@@ -12,6 +12,7 @@ The purpose of this program is to simplify the process of creating the JSON file
 **Lets get to it!**
 
 ##### 1. Download ta_json_builder.jar
+###### https://github.com/kafifi/Tetration_JSON-Builder_JAVA/blob/Tetration_JSON-Builder_JAVA/TA_Tools/ta_json_builder.jar
 ##### 2. Verify that you have Java installed
 ######     root@ubuntu:~/DevNet$ java -version 
 ######     java version "1.8.0_121" 
