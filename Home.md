@@ -26,7 +26,8 @@ The purpose of this program is to simplify the process of creating the JSON file
 ######SLB or CMDB or RTE or DNS
 #####      `<seedFileLocation>`: 
 ######Absolute and Relative path
-######See Seed File Format: https://github.com/kafifi/Tetration_JSON-Builder_JAVA/tree/Tetration_JSON-Builder_JAVA/TA_Tools/Seed%20File%20Format
+#####See Seed File Format: 
+######https://github.com/kafifi/Tetration_JSON-Builder_JAVA/tree/Tetration_JSON-Builder_JAVA/TA_Tools/Seed%20File%20Format
 #####   Example: 
 ######java -jar ta_json_builder.jar slb slb.csv
 #####    Expected Output: 
