@@ -5,9 +5,9 @@
 At the heart of Cisco Tetration Analytics platform is a customized big data engine, enhanced to deal with large volumes of streaming data.  Automated Machine Learning, historical and predictive flow simulation and alerting are a few of the capabilities included in Tetration.
 
 Data is collected and fed into Tetration a few different ways:
-One way is to do this is to ingest 3rd Party data; ex: DNS, Server Load Balancer, Routing-Tags and CMDB data to increase the Tetartion Cluster’s full understanding of an environment. 
+One way is to do this is to ingest 3rd Party data; ex: DNS, Server Load Balancer, Routing-Tags and CMDB data to increase the Tetration Cluster’s full understanding of an environment. 
 
-The purpose of this program is to simplify the process of creating the JSON files required by the Tetartion cluster. 
+The purpose of this program is to simplify the process of creating the JSON files required by the Tetration cluster. 
 
 **Lets get to it!**
 
